@@ -1,6 +1,6 @@
 name: Feature request
 description: Propose a feature or a documentation change
-labels: ["enhancement"]
+labels: ['enhancement']
 body:
   - type: checkboxes
     id: existing

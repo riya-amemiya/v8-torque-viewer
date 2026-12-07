@@ -1,6 +1,6 @@
 name: Bug report
 description: Report incorrect output, a crash, or a rendering problem
-labels: ["bug"]
+labels: ['bug']
 body:
   - type: checkboxes
     id: existing
