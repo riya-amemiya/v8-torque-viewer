@@ -1,6 +1,7 @@
 shared:
   ci_checks: &ci_checks
     - check-success = ci
+    - check-success = Analyze (javascript-typescript)
 
 merge_protections_settings:
   auto_merge_conditions:
